@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management System</title>
+    <link rel="shortcut icon" href="image/logo.png"
+        type="image/x-icon">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+</head>
+
+<body style="background-color: #EAEFEF ;">
+    <nav id="nav" class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container-fluid p-0">
+            <div class="row align-items-center w-100">
+                <!-- Brand Column -->
+                <div id="nav-part1" class="p-0 col-4 col-sm-4 col-md-4 col-lg-2">
+                    <svg id="schoolIcon" width="70" height="65" viewBox="0 0 106 106" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" class="z-2">
+                        <g clip-path="url(#clip0_school)">
+                            <path d="M10 50 L53 20 L96 50" stroke="currentColor" stroke-width="4" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                            <rect x="20" y="50" width="66" height="45" stroke="currentColor" stroke-width="4"
+                                fill="none" />
+
+                            <path d="M46 95 V70 A7 7 0 0 1 60 70 V95" stroke="currentColor" stroke-width="4"
+                                fill="none" />
+
+                            <rect x="25" y="60" width="20" height="15" stroke="currentColor" stroke-width="3"
+                                fill="none" />
+                            <rect x="61" y="60" width="20" height="15" stroke="currentColor" stroke-width="3"
+                                fill="none" />
+
+                            <circle cx="53" cy="37" r="6" stroke="currentColor" stroke-width="3" fill="none" />
+                            <path d="M53 37 L53 33 M53 37 L57 37" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" />
+
+                            <path d="M75 10 V25" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                            <path d="M75 12 L90 16 L75 20" stroke="currentColor" stroke-width="2" fill="none" />
+                        </g>
+                        <defs>
+                            <clipPath id="clip0_school">
+                                <rect width="106" height="106" fill="white" />
+                            </clipPath>
+                        </defs>
+                    </svg>
+
+                    <svg id="twogoodlogo" width="200" height="250" viewBox="0 0 900 250"
+                        xmlns="http://www.w3.org/2000/svg" class="go1438215768" style="transform: translate(0px, 0px);">
+
+                        <text x="30" y="110"
+                            style="font-family: 'Pacifico','Brush Script MT',cursive; font-size: 140px; fill: black;">
+                            Sutex
+                        </text>
+
+                        <text x="30" y="220"
+                            style="font-family: 'Pacifico','Brush Script MT',cursive; font-size: 140px; fill: black;">
+                            Amroli
+                        </text>
+                    </svg>
+
+                </div>
+
+                <!-- Navigation Menu Column -->
+                <div class="col-5 col-sm-6 col-lg-9 col-md-6 m-0 p-0">
+                    <div class="collapse navbar-collapse p-4 p-lg-0" id="navbarNav">
+                        <div class="row w-100">
+                            <div class="col-12">
+                                <ul id="nav-part2" class="navbar-nav ms-auto justify-content-lg-end">
+                                    <li id="links" class="nav-item col-12 col-lg-auto mb-3 mb-lg-0">
+                                        <a href="/index.html">Home</a>
+                                    </li>
+                                    <li id="links" class="nav-item col-12 col-lg-auto mb-3 mb-lg-0">
+                                        <a href="/about.html">About US</a>
+                                    </li>
+                                    <li id="links" class="nav-item col-12 col-lg-auto mb-3 mb-lg-0">
+
+                                        <a href="/addmission.html">Admissions</a>
+                                    </li>
+                                    <li id="links" class="nav-item col-12 col-lg-auto mb-3 mb-lg-0">
+                                        <a href="/faculties.html">Teachers</a>
+
+                                    </li>
+                                    <li id="links" class="nav-item col-12 col-lg-auto mb-3 mb-lg-0">
+                                        <a href="/feedbackform.html">Feedback Form</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ICONS -->
+                <div id="icons" class="col-lg-1 col-md-2 col-3 col-sm-2">
+                    <a class="text-decoration-none" style="color: #212529;" data-bs-toggle="offcanvas"
+                        href="#offcanvasExample" role="button" aria-controls="offcanvasExample">
+                        <i class="ri-menu-fill"></i>
+                    </a>
+                    <i class="ri-shopping-cart-2-line"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- OFF CANVAS -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasExampleLabel">School Management</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+
+            <ul id="nav-part-canvas" class="list-unstyled">
+                <li id="links"><a href="/index.html">Home</a></li>
+                <li id="links"><a href="/about.html">About Us</a></li>
+                <li id="links"><a href="/addmission.html">Admissions</a></li>
+                <li id="links"><a href="/faculties.html">Faculties</a></li>
+                <li id="links"><a href="/feedbackform.html">Feedback Form</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div id="cursor cursorOther"></div>
+    <div id="main h-100">
+        <div class="container mb-5" style="margin-top: 12vw;">
+            <h2 class="mb-4 text-center">📋 School Feedback Form</h2>
+
+            <form id="feedbackForm" class="bg-white p-4 shadow rounded">
+                <div class="mb-3">
+                    <label for="name" class="form-label">👤 Full Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Enter your full name">
+                    <div class="error" id="nameError"></div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">📧 Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email address">
+                    <div class="error" id="emailError"></div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="phone" class="form-label">📞 Phone Number</label>
+                    <input type="text" class="form-control" id="phone" placeholder="Enter your phone number">
+                    <div class="error" id="phoneError"></div>
+                </div>
+
+                <div class="mb-3">
+                    <label for="message" class="form-label">✍️ Feedback</label>
+                    <textarea class="form-control" id="message" rows="4"
+                        placeholder="Write your feedback here..."></textarea>
+                    <div class="error" id="messageError"></div>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100">Submit Feedback</button>
+            </form>
+        </div>
+
+
+        <footer class="bg-dark text-white pt-5 pb-4 h-100">
+            <div class="container text-md-left">
+                <div class="row text-md-left">
+
+                    <!-- About Section -->
+                    <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">School Management</h5>
+                        <p>
+                            A smart and secure school management system to streamline academic and administrative tasks
+                            efficiently.
+                        </p>
+                    </div>
+
+                    <!-- Quick Links -->
+                    <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Quick Links</h5>
+                        <p><a href="#" class="text-white text-decoration-none">Home</a></p>
+                        <p><a href="#" class="text-white text-decoration-none">Admissions</a></p>
+                        <p><a href="#" class="text-white text-decoration-none">Courses</a></p>
+                        <p><a href="#" class="text-white text-decoration-none">Contact</a></p>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
+                        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Contact</h5>
+                        <p><i class="bi bi-geo-alt-fill me-2"></i>123 School Road, City, Country</p>
+                        <p><i class="bi bi-envelope-fill me-2"></i>info@school.edu</p>
+                        <p><i class="bi bi-phone-fill me-2"></i>+123 456 7890</p>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mt-3">
+                        <h5 class="text-uppercase mb-4 font-weight-bold text-warning">Follow Us</h5>
+                        <a href="#" class="text-white me-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-4"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white me-4"><i class="bi bi-linkedin"></i></a>
+                    </div>
+
+                </div>
+
+                <!-- Copyright -->
+                <div class="row mt-4">
+                    <div class="col-md-12 text-center">
+                        <p class="text-white">© 2025 School Management System. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function formValidation() {
+            const form = document.getElementById("feedbackForm");
+            if (!form) {
+                console.warn("Form not found!");
+                return;
+            }
+
+            form.addEventListener("submit", function (e) {
+                e.preventDefault();
+
+                const nameError = document.getElementById("nameError");
+                const emailError = document.getElementById("emailError");
+                const phoneError = document.getElementById("phoneError");
+                const messageError = document.getElementById("messageError");
+
+                if (!nameError || !emailError || !phoneError || !messageError) {
+                    alert("One or more error elements not found!");
+                    return;
+                }
+
+                nameError.textContent = "";
+                emailError.textContent = "";
+                phoneError.textContent = "";
+                messageError.textContent = "";
+
+                let isValid = true;
+                const name = document.getElementById("name").value.trim();
+                const email = document.getElementById("email").value.trim();
+                const phone = document.getElementById("phone").value.trim();
+                const message = document.getElementById("message").value.trim();
+
+                if (name === "") {
+                    nameError.textContent = "Please enter your name.";
+                    isValid = false;
+                }
+
+                const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+                if (email === "") {
+                    emailError.textContent = "Email is required.";
+                    isValid = false;
+                } else if (!emailPattern.test(email)) {
+                    emailError.textContent = "Enter a valid email.";
+                    isValid = false;
+                }
+
+                const phonePattern = /^[0-9]{10}$/;
+                if (phone === "") {
+                    phoneError.textContent = "Phone is required.";
+                    isValid = false;
+                } else if (!phonePattern.test(phone)) {
+                    phoneError.textContent = "Enter a valid 10-digit number.";
+                    isValid = false;
+                }
+
+                if (message === "") {
+                    messageError.textContent = "Please enter feedback.";
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    alert("Thank you for your feedback!");
+                    form.reset();
+                }
+            });
+        }
+        formValidation()
+    </script>
+</body>
+
+</html>
